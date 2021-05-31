@@ -9,3 +9,7 @@ Building the site locally is fairly simple, just run the following:
 `bundle exec jekyll serve --incremental`
 
 The incremental flag allows you to make changes without re-running the server.
+
+### Create new post 
+
+To create a new post see [Create new post](https://github.com/miotke/andrewmiotke.com/wiki/Commands)
