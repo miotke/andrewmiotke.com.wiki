@@ -12,4 +12,4 @@ The incremental flag allows you to make changes without re-running the server.
 
 ### Create new post 
 
-To create a new post see [Create new post](https://github.com/miotke/andrewmiotke.com/wiki/Commands)
+To create a new post see [Create new post](https://github.com/miotke/andrewmiotke.com/wiki/Create-new-post)
